@@ -68,8 +68,8 @@ export default function SampleStrip() {
       </div>
 
       <p className="max-w-content mx-auto px-6 md:px-10 text-xs text-ink/45 mt-6 max-w-xl">
-        Illustrative finishes shown for layout purposes — replace with ANG's
-        verified colour collection before publishing.
+        Illustrative finishes shown for layout purposes — replace with
+        ANG&rsquo;s verified colour collection before publishing.
       </p>
     </section>
   );
